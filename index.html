@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>Ecommerce Product Page</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+
+  <div class="lightbox hidden" id="lightbox">
+
+    <div class="lightbox-content">
+
+      <img
+        src="./images/icon-close.svg"
+        class="close-lightbox"
+        id="closeLightbox"
+        alt=""
+      >
+
+      <div class="lightbox-main">
+
+        <button class="lightbox-btn prev" id="prevBtn">
+
+          <img
+            src="./images/icon-previous.svg"
+            alt=""
+          >
+
+        </button>
+
+        <img
+          src="./images/image-product-1.jpg"
+          class="lightbox-image"
+          id="lightboxImage"
+          alt=""
+        >
+
+        <button class="lightbox-btn next" id="nextBtn">
+
+          <img
+            src="./images/icon-next.svg"
+            alt=""
+          >
+
+        </button>
+
+      </div>
+
+      <div class="lightbox-thumbnails">
+
+        <img
+          class="lightbox-thumb active-thumb"
+          src="./images/image-product-1-thumbnail.jpg"
+          data-full="./images/image-product-1.jpg"
+          alt=""
+        >
+
+        <img
+          class="lightbox-thumb"
+          src="./images/image-product-2-thumbnail.jpg"
+          data-full="./images/image-product-2.jpg"
+          alt=""
+        >
+
+        <img
+          class="lightbox-thumb"
+          src="./images/image-product-3-thumbnail.jpg"
+          data-full="./images/image-product-3.jpg"
+          alt=""
+        >
+
+        <img
+          class="lightbox-thumb"
+          src="./images/image-product-4-thumbnail.jpg"
+          data-full="./images/image-product-4.jpg"
+          alt=""
+        >
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+
+  <header class="navbar">
+
+    <div class="nav-left">
+
+      <img
+        src="./images/icon-menu.svg"
+        class="menu-icon"
+        alt=""
+      >
+
+      <h1 class="logo">sneakers</h1>
+
+      <nav>
+
+        <a href="#">Collections</a>
+        <a href="#">Men</a>
+        <a href="#">Women</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+
+      </nav>
+
+    </div>
+
+    <div class="nav-right">
+
+      <div class="cart-icon" id="cartIcon">
+
+        <img
+          src="./images/icon-cart.svg"
+          alt=""
+        >
+
+        <span id="cartCount">0</span>
+
+      </div>
+
+      <img
+        src="./images/image-avatar.png"
+        class="avatar"
+        alt=""
+      >
+
+    </div>
+
+  </header>
+
+
+
+  <div class="cart-box hidden" id="cartBox">
+
+    <h3>Cart</h3>
+
+    <div class="cart-content" id="cartContent">
+
+      <p class="empty-cart">
+        Your cart is empty.
+      </p>
+
+    </div>
+
+  </div>
+
+
+  <main class="container">
+
+
+    <section class="gallery">
+
+      <img
+        src="./images/image-product-1.jpg"
+        class="main-image"
+        id="mainImage"
+        alt=""
+      >
+
+      <div class="thumbnails">
+
+        <img
+          class="thumb active-thumb"
+          src="./images/image-product-1-thumbnail.jpg"
+          data-full="./images/image-product-1.jpg"
+          alt=""
+        >
+
+        <img
+          class="thumb"
+          src="./images/image-product-2-thumbnail.jpg"
+          data-full="./images/image-product-2.jpg"
+          alt=""
+        >
+
+        <img
+          class="thumb"
+          src="./images/image-product-3-thumbnail.jpg"
+          data-full="./images/image-product-3.jpg"
+          alt=""
+        >
+
+        <img
+          class="thumb"
+          src="./images/image-product-4-thumbnail.jpg"
+          data-full="./images/image-product-4.jpg"
+          alt=""
+        >
+
+      </div>
+
+    </section>
+
+    <!-- PRODUCT -->
+
+    <section class="product-info">
+
+      <h4>SNEAKER COMPANY</h4>
+
+      <h2>
+        Fall Limited Edition Sneakers
+      </h2>
+
+      <p>
+        These low-profile sneakers are your perfect casual wear companion.
+        Featuring a durable rubber outer sole, they’ll withstand everything
+        the weather can offer.
+      </p>
+
+      <div class="price">
+
+        <div class="price-row">
+
+          <span class="current-price">
+            $125.00
+          </span>
+
+          <span class="discount">
+            50%
+          </span>
+
+        </div>
+
+        <del>$250.00</del>
+
+      </div>
+
+      <div class="actions">
+
+        <div class="quantity-box">
+
+          <button id="minusBtn">
+
+            <img
+              src="./images/icon-minus.svg"
+              alt=""
+            >
+
+          </button>
+
+          <span id="quantity">0</span>
+
+          <button id="plusBtn">
+
+            <img
+              src="./images/icon-plus.svg"
+              alt=""
+            >
+
+          </button>
+
+        </div>
+        <button class="add-to-cart" id="addToCart">
+          <img
+            src="./images/icon-cart.svg"
+            alt=""
+          >
+          Add to cart
+        </button>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
